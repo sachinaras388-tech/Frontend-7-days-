@@ -1,0 +1,150 @@
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.box1{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box2{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box3{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box4{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+.box4:hover{
+    box-shadow: 10px 10px 10px black;
+    height: 380px;
+}
+.box3:hover{
+     box-shadow: 10px 10px 10px black;
+      height: 380px;
+}
+.box2:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 380px;
+}
+.box1:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 400px;
+}
+.img-style{
+    width: 33vh;
+     border-radius: 5px;
+     height: 200px;
+
+}
+.img-style1{
+     width: 33vh;
+      border-radius: 5px;
+
+
+}
+.img-style2{
+    width: 33vh;
+     border-radius: 5px;
+
+
+}
+.img-style3{
+    width: 33vh;
+    border-radius: 5px;
+
+}
+.main-cart{
+    flex-direction: row;
+    display: flex;
+    justify-content:center;
+     gap: 30px;
+}
+.button-style{
+    padding: 10px;
+    background-color:rgb(81, 190, 54);
+    color: rgb(0, 0, 0);
+    width: 100px;
+    border-radius: 10px;
+    
+}
+.button-style:hover{
+    box-shadow: 5px 5px 5px rgb(5, 2, 29);
+    height:40px;
+}
+*{
+    background-color: rgb(224, 220, 243);
+}
+.box5{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box6{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box7{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box8{
+    height: 350px;
+    width: 250px;
+    border: 2px solid black;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.box5:hover{
+   box-shadow: 10px 10px 10px black;
+    height: 380px;
+}
+.box6:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 380px;
+}
+.box7:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 380px;
+}
+.box8:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 380px;
+}
+.main-cart1{
+    flex-direction: row;
+    display: flex;
+    justify-content:center;
+    gap: 26px;
+}

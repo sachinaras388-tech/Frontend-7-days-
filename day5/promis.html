@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let promn=new Promise((reslove,reject)=>{
+          let num=4;
+          if(num%2===0){
+            reslove("The num is devisibale:");
+          }else{
+            reject("The num is not divisible:")
+          }
+          
+        })
+        promn
+        .then((res)=>{
+            console.log(res);
+        })
+        .catch((err)=>{
+            console.log(err);
+        })
+       function callback(){
+        return new Promise((reslove,reject)=>{
+            let number=9;
+            if(number%2==0){
+                reslove("The number is divisible by 2");
+            }else{
+                reject("The number is not divisible by 2!")
+            }
+
+        })
+       }
+       async function res(){
+        try{
+            let dom=await callback();
+            console.log(dom)
+        }
+        catch(f){
+            console.log(f);
+        }
+       }
+       res();
+        
+    </script>
+
+
+
+
+</body>
+</html>

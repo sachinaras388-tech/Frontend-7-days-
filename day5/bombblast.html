@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<style>
+    #main{
+        margin-left: 33%;
+        border: 2px double black;
+        text-align: center;
+        height: 98vh;
+        width: 650px;
+        background-color: aquamarine;
+        border-radius: 30px;
+    }
+    input{
+        width: 200px;
+        padding: 10px;
+        border-radius: 10px;
+    }
+    button{
+        width: 100px;
+        padding:10px;
+         border-radius: 10px;
+    }
+</style>
+<body>
+   <div id="main">
+    <br>
+    <br>
+  <input type="text" id="student">  
+    <button onclick="bom()">check</button>
+    <br>
+    <h1 id="statusid">Status:</h1>
+    <h1 id="timerofcode"></h1>
+    </div>
+
+<script>
+    let stu=document.getElementById("statusid");
+    let maindiv=document.getElementById("main");
+    let inpuntid=document.getElementById("student");
+    let time=document.getElementById("timerofcode");       
+    function bom(){
+        if(inpuntid.value===""){
+            alert("Plese enter how many of you?")
+        }
+        let integervalue = parseInt(inpuntid.value)       
+        if(integervalue===60){
+            stu.textContent=" Status:All are safe✅🫂";
+             maindiv.style.backgroundColor="green";
+            stu.style.color="#fff";
+            clearInterval(second)
+        }
+    }
+    let count=0
+    let second=setInterval(()=>{
+        count=count+1;
+        //let integervalue=document.getElementById("student")
+        time.textContent= "Timer:"+count;
+        
+        if(count===10){
+            stu.textContent=" Status:Time is over! you are blast❌⚠️🚀💥";
+            stu.style.color="#fff";
+            maindiv.style.backgroundColor="red";
+
+            
+            clearInterval(second)
+        }
+            },1000)
+
+
+
+</script>
+</body>
+</html>

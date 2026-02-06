@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button-style{
+            height: 30px;
+            width: 300px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            justify-content: center;
+            margin-left: 41%;
+        }
+        h1{
+            text-align: center;
+           font-size: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="mainh1">Colse the door</h1>
+    <br>
+    <br>
+    <div class="button-style">
+
+<button onclick="chenge()">Push to Open</button>
+<button onclick="demo()">Pull to Close</button>
+</div>
+
+    <script>
+        let h1tag=document.getElementById("mainh1")
+        function chenge(){
+            h1tag.textContent="Door is Opened";
+            h1tag.style.color="#fff";
+            document. body. style.backgroundColor="blue";
+         
+        }
+           function demo(){
+            h1tag.textContent="Door is Colosed";
+            h1tag.style.color="black";
+            document.body.style.backgroundColor="yellow";
+          
+        }
+       
+
+    </script>
+</body>
+</html>

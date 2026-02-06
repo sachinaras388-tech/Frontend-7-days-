@@ -1,0 +1,32 @@
+.box {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #ffffff;
+  padding: 40px;
+  color: #000000;
+}
+
+.footer-col {
+  list-style: none;
+  padding: 0;
+  font-weight: bolder;
+}
+
+.footer-col li {
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.img-style {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.img-style img {
+  width: 140px;
+}
+.img-style:hover{
+    width: 180px;
+}

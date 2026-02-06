@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .img-style{
+            align-items: center;
+            justify-content: center;
+            margin-left: 35%;
+             width: 470px;
+             height: 250px;
+              border-radius: 40px;
+            
+        }
+        .img-style1{
+            height: 250px;
+            width: 470px;
+              align-items: center;
+            justify-content: center;
+            margin-left: 35%;
+            border-radius: 40px;
+        }
+        .bulb{
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            gap: 30px;
+
+        }
+        .on{
+            width: 100px;
+            padding: 10px;
+            background-color: blue;
+            color: #fff;
+            border-radius: 10px;
+        }
+        .off{
+            width: 100px;
+             padding: 10px;
+              background-color: blue;
+            color: #fff;
+            border-radius: 10px;
+        }
+        *{
+            background-color: black;
+        }
+
+    </style>
+</head>
+<body style="height: 100vh;">
+    <img id="img1"  class="img-style" src="https://cdn5.vectorstock.com/i/1000x1000/70/44/3d-realistic-off-light-bulb-icon-closeup-vector-27407044.jpg" alt="">
+    <br>
+    <img id="cat"  class="img-style1" src="https://tse3.mm.bing.net/th/id/OIP.MU7SBMscbgKzMZyXMkTHlQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+    <br>
+    <br>
+   
+    <div class="bulb">
+        <button class="on" onclick="on()">baro pa</button>
+        <button class="off" onclick="off()">Sir namaste Sir</button>
+    </div>
+    <script>
+        let bulb=document.getElementById("img1");
+        console.log(bulb);
+        let caton=document.getElementById("cat");
+        console.log(cat);
+
+        function on(){
+          img1.src="https://tse2.mm.bing.net/th/id/OIP.yhVGE_wZzaDRbG6R5szOfgHaFw?rs=1&pid=ImgDetMain&o=7&rm=3";
+         caton.src="https://tse1.explicit.bing.net/th/id/OIP.EOK8RIGqU9hK9tSROyLMEwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3";
+     
+         
+            
+        }
+        function off(){
+         img1.src="https://webneel.com/daily/sites/default/files/images/daily/06-2020/15-indian-wedding-photography-funny-navdeep-soni.jpg"
+         caton.src="https://c8.alamy.com/comp/EC5KM0/funny-indian-boy-give-punch-EC5KM0.jpg"
+        }
+        
+
+</script>
+</body>
+</html>
+
+        

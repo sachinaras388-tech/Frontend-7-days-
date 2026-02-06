@@ -1,0 +1,123 @@
+
+.box1{
+    height: 350px;
+    width: 300px;
+    border: 2px solid black;
+    padding: 10px;
+      border-radius: 20px;
+       transition: color 0.5s ease, transform 0.5s ease;
+}
+.box2{
+    height: 350px;
+     width: 300px;
+    border: 2px solid black;
+       padding: 10px;
+         border-radius: 20px;
+          transition: color 0.5s ease, transform 0.5s ease;
+}
+.box3{
+    height: 350px;
+      width: 300px;
+    border: 2px solid black;
+       padding: 10px;
+         border-radius: 20px;
+          transition: color 0.5s ease, transform 0.5s ease;
+}
+.box4{
+    height: 350px;
+     width: 300px;
+    border: 2px solid black;
+       padding: 10px;
+       border-radius: 20px;
+        transition: color 0.5s ease, transform 0.5s ease;
+}
+.img-style2{
+    width: 38vh;
+    border-radius: 10px;
+
+}
+.main-div{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+}
+h2{
+    color: rgb(14, 13, 13);
+    font-size: larger;
+    font-weight: bold;
+}
+h1{
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    font-size: 40px;
+    border-radius: 20px;
+}
+h1:hover{
+    box-shadow: 5px 5px 5px black;
+    color: rgb(255, 0, 0);
+}
+.box1:hover{
+    box-shadow: 10px 10px 10px black;
+    height: 370px;
+     transform: scale(1.1);
+}
+.box2:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 370px;
+      transform: scale(1.1);
+}
+.box3:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 370px;
+      transform: scale(1.1);
+}
+.box4:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 370px;
+      transform: scale(1.1);
+}
+.button-style{
+    width: 100px;
+    color: #ffff;
+    background-color: blue;
+    border-radius: 10px;
+}
+.button-style:hover{
+    box-shadow: 5px 5px 5px black;
+}
+.nav-bar{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    font-size:30px;
+    height: 50px;
+    border-radius: 20px;
+    color: blue;
+    transition: color 0.5s ease, transform 0.5s ease;
+
+}
+.nav-bar:hover{
+    box-shadow: 5px 5px 5px black;
+    transform: scale(1.0);
+}
+*{
+    background-color: bisque;
+}
+.img-style3{
+    border-radius: 90%;
+    height: 100px;
+    width: 15vh;
+    margin-left: 30%;
+   
+   
+}
+.card{
+    display: flex;
+    justify-content: space-around;
+     margin-bottom: 2%;
+}

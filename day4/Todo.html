@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Todoslist</title>
+    <style>
+        .main{
+            align-items:start;
+            justify-content: center;
+            height: 90vh;
+            margin-top: 5%;
+            border: 2px solid black;
+            text-align: center;
+            border-radius: 20px;
+            width: 600px;
+            margin-left: 30%;
+            background-color: bisque;
+            font-family: initial;
+            font-weight: bold;
+        }
+        
+        input{
+            background-color: #fff;
+            color: black;
+            padding: 20px;
+             width: 200px;
+             border-radius: 20px;
+        }
+        button{
+            padding: 20px;
+            width: 100px;
+              border-radius: 10px;
+        }
+     
+    </style>
+</head>
+<body>
+    <div class="main">
+            <h1>Todos list </h1>
+        <input type="text" id="mainid" placeholder="Enter eny thing">
+        <button onclick="clickme()">Add</button>
+        <ol id="orderlist">
+
+        </ol>
+        <script>
+
+            let contener=document.getElementById("mainid");
+            console.log(contener);
+            let order=document.getElementById("orderlist");  
+            console.log(order);
+             let arr=[];                      
+            function clickme(){
+                if(contener.value===""){
+                    alert("enter any think");
+                }else{
+                   arr.push(contener.value);
+                   contener.value="";
+                   console.log(arr);
+                   order.innerHTML="";
+                   block();
+                   
+                }
+            }
+
+            function  block(){
+                 arr.forEach((item,index)=>{
+                    let listof=document.createElement("li");
+                    listof.textContent=item;
+                    order.appendChild(listof)
+                    console.log(listof);
+                    let edit= document.createElement("button");
+                    edit.textContent="Edit"
+
+
+
+                    edit.onclick=function(){
+                        //alert("button clicked")
+                        let user=prompt("Enter your udeted value",item);
+                        arr[index]=user;
+                        console.log(arr);
+                        order.innerHTML="";
+                        block();
+                    }
+                    listof.appendChild(edit);
+                    let deleteb=document.createElement("button");
+                    deleteb.textContent="Delete";
+                    deleteb.onclick=function(){
+                       arr.splice(index,1)
+                       order.innerHTML=""
+                       block();
+                    }
+                    listof.appendChild(deleteb);
+                   })
+            }
+
+        </script>
+    </div>
+</body>
+</html>

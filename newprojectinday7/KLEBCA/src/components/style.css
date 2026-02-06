@@ -1,0 +1,191 @@
+.login{
+    border: 2px solid #fff;
+     justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3%;
+    width:400px;
+    height: 500px;
+    color: rgb(89, 255, 0);
+    border-radius: 20px;
+     background:linear-gradient(-45deg,#ff3f6c,#ff9a3c,#ff3f6c);
+    background-size:400% 400%;
+     animation:bg 10s infinite;
+     background-image: url("https://b.zmtcdn.com/data/pictures/chains/9/35299/430cbf66240b51d555d71260efcde836.jpg");
+}
+input{
+    width: 300px;
+    padding: 10px;
+    border-radius: 5px;
+}
+.style{
+    width: 100px;
+    background-color:red;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+.main-card{
+    gap: 20px;
+ height:95vh;
+  background:linear-gradient(-45deg,#ff3f6c,#ff9a3c,#ff3f6c);
+    background-size:400% 400%;
+     animation:bg 25s infinite;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  text-align:center;
+  
+
+}
+
+@keyframes bg{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.boxofimg{
+    border: 2px beige solid;
+    height: 350px;
+    width: 200px;
+    border-radius: 20px;
+    
+}
+.img-style1{
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+.boxofimg1{
+    border: 2px beige solid;
+    height: 350px;
+    width: 200px;
+     border-radius: 20px;
+    
+}
+.main-divs{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 50px;
+   
+
+}
+.second-div{
+   display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 50px; 
+}
+.img-style-img{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+}
+.third-div{
+    display: flex;
+    flex-direction: row;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 30px;
+    align-items: center;
+    
+}
+.third-div:hover{
+    box-shadow: 10px 10px 10px black;
+}
+.img-style-img1{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin-left: 35%;
+}
+.boxofimg1:hover{
+    box-shadow: 10px 10px 10px black;
+}
+.boxofimg:hover{
+    box-shadow: 10px 10px 10px black;
+}
+
+.offer{
+  background:black;
+  color:white;
+  padding:30px;
+  border-radius:15px;
+  margin:20px 0;
+  animation:pulse 2s infinite;
+  width: 92%;
+  margin-left: 45px;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1)}
+  60%{transform:scale(1.05)}
+  100%{transform:scale(1)}
+}
+label{
+    font-size: 30px;
+    font-weight: bold;
+}
+.Pizzaoff{
+    height: 240px;
+    width: 200px;
+    border: 2px solid beige;
+    border-radius: 10px;
+}
+.pizza-img{
+    height: 150px;
+    width: 200px;
+    border-radius: 10px;
+    
+}
+.pizza-main{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    text-align: center;
+    
+}
+.pizzamain{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    text-align: center;
+    
+}
+.Pizzaoff1{
+    height: 240px;
+    width: 200px;
+    border: 2px solid beige;
+    border-radius: 10px;
+}
+button{
+    margin-top: 12%;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: yellowgreen;
+    color: black;
+}
+button:hover{
+    box-shadow: 5px 5px 5px black;
+}
+.Pizzaoff:hover{
+    box-shadow: 10px 10px 10px black;
+}
+.Pizzaoff1:hover{
+    box-shadow: 10px 10px 10px black;
+}
+.free{
+    width: 230vh;
+    height: 100vh;
+}

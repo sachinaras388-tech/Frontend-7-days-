@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="changeColor()">Next Color</button>
+
+<script>
+  let colors = [];
+
+  for (let i = 0; i <= 0xFFFFFF; i++) {
+    colors.push("#" + i.toString(16).padStart(6, "1"));
+  }
+
+  let i = 1;
+
+  function changeColor() {
+    document.body.style.backgroundColor = colors[i];
+    i++;
+
+    if (i >= colors.length) {
+      i = 0;
+    }
+  }
+  console.log("colors");
+</script>
+</body>
+</html>

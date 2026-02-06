@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+
+function add(a,b,fun){ 
+    console.log("Addition of two number is :",a+b);
+    fun(5,6,mul)
+}
+
+function sub(a,b,fun){
+    console.log("sub calliiing .....",a-b);
+    fun(5,5)
+}
+
+function mul(a,b){
+    console.log("multiplication is",a*b)
+}
+add(2,3,sub)
+
+
+
+
+
+
+function dom(a,b,cel){
+    console.log("Division of two number:",a/b);
+    cel(80,90)
+}
+function mo(a,b){
+    console.log("modulas of two number is:",a*b);
+   
+
+}
+dom(20,30,mo)
+
+
+function intrest(p,t,r,dom){
+    console.log("interst of ptr:",p*t*r/100);
+   
+}
+
+intrest(100,3,7)
+
+
+
+    </script>
+</body>
+</html>

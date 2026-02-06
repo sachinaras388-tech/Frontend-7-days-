@@ -1,0 +1,19 @@
+
+.main-head{
+     background:#ff3f6c;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-radius: 5px;
+ 
+    
+}
+.tomoto{
+    justify-content:space-around;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}

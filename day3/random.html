@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main-div{
+            border: 2px solid black;
+            padding: 20px;
+            width: 500px;
+            align-items: center;
+            margin-left: 35%;
+            border-radius: 20px;
+
+
+            margin-top: 15%;
+            background-color: bisque;
+            color: rgb(0, 0, 0);
+        }
+        *{
+            background-color: aqua;
+        }
+        button{
+            padding: 5px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-div">
+    <input id="uservaluis" type="text">
+    <button  onclick="checkbutton()">Check</button>
+    <h1 id="statusid">Status:</h1>
+    </div>
+    <script>
+       
+        let uservalue=document.getElementById("uservaluis");
+        console.log(uservalue);
+        let Statusmsg=document.getElementById("statusid");
+         let number=Math.ceil(Math.random()*10)
+         console.log(number)
+         
+      
+        function checkbutton(){
+         let enterdvalue=uservaluis.value;
+         let convertint = parseInt(enterdvalue)
+         console.log(convertint)
+         if(convertint===number){
+           Statusmsg.textContent="Status:Congratulations you win🎉";
+           Statusmsg.style.color="green"
+
+
+         }
+         else if(convertint>number){
+            Statusmsg.textContent="Status:!Sorry you greter";
+            Statusmsg.style.color="red"
+
+         }else if(convertint<number){
+            Statusmsg.textContent="Status:Sorry u very low!";
+            Statusmsg.style.color="blue"
+
+         }else{
+            alert(" plase enter any number")
+         }
+         
+        }
+        
+    </script>
+</body>
+</html>

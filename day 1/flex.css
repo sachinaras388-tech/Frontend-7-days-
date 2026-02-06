@@ -1,0 +1,106 @@
+.box1{
+     height: 350px;
+    width: 250px;
+   border: 2px solid #000000;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+
+
+.box2{
+ height: 350px;
+    width: 250px;
+     border: 2px solid #000000;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+
+.box3{
+ height: 350px;
+    width: 250px;
+    border: 2px solid #000000;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+
+.box4{
+ height: 350px;
+    width: 250px;
+    border: 2px solid #000000;
+     padding: 10px;
+     text-align: center;
+     border-radius: 10px;
+}
+.img-style{
+width: 33vh;
+border-radius: 5px;
+}
+.img-style1{
+width: 33vh;
+border-radius: 5px;
+}
+.img-style2{
+width: 33vh;
+border-radius: 5px;
+height: 28vh;
+}
+.img-style3{
+width: 33vh;
+border-radius: 5px;
+}
+.button-style{
+    background-color: darkgoldenrod;
+    color: rgb(226, 211, 211);
+}
+h2{
+    color: rgb(163, 76, 0);
+}
+.main-cart{
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+  
+    gap: 20px;
+}
+.cart{
+     justify-content: center;
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+    height: 100vh;
+    gap: 20px;
+}
+.cart-main{
+     justify-content: center;
+    display: flex;
+    flex-direction: row;
+    align-items:start;
+    height: 100vh;
+    gap: 20px;
+}
+*{
+    background-color: rgb(240, 216, 209);
+}
+.button-style{
+    border-radius: 5px;
+}
+.box1:hover{
+    box-shadow: 10px 10px 10px black;
+       height: 370px;
+}
+.box2:hover:hover{
+    box-shadow: 10px 10px 10px black;
+      height: 370px;
+}
+.box3:hover:hover{
+    box-shadow: 10px 10px 10px black;
+      height: 370px;
+}
+.box4:hover:hover{
+    box-shadow: 10px 10px 10px black;
+     height: 370px;
+}
